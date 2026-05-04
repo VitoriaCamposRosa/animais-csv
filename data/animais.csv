@@ -1,0 +1,33 @@
+id,nome,especie,habitat,peso_kg,status_conservacao
+1,Leão,Panthera leo,Savana,190.0,Vulnerável
+2,Elefante Africano,Loxodonta africana,Savana,6000.0,Vulnerável
+3,Tigre de Bengala,Panthera tigris tigris,Floresta,220.0,Em Perigo
+4,Gorila da Montanha,Gorilla beringei,Floresta,195.0,Em Perigo Crítico
+5,Panda Gigante,Ailuropoda melanoleuca,Floresta,120.0,Vulnerável
+6,Lobo Cinzento,Canis lupus,Floresta,45.0,Pouco Preocupante
+7,Águia Harpia,Harpia harpyja,Floresta,9.0,Vulnerável
+8,Onça-Pintada,Panthera onca,Floresta,96.0,Vulnerável
+9,Rinoceronte Branco,Ceratotherium simum,Savana,2300.0,Quase Ameaçado
+10,Baleia Jubarte,Megaptera novaeangliae,Oceano,30000.0,Pouco Preocupante
+11,Golfinho Nariz de Garrafa,Tursiops truncatus,Oceano,300.0,Pouco Preocupante
+12,Tartaruga Verde,Chelonia mydas,Oceano,190.0,Em Perigo
+13,Pinguim Imperador,Aptenodytes forsteri,Polar,40.0,Quase Ameaçado
+14,Urso Polar,Ursus maritimus,Polar,500.0,Vulnerável
+15,Lobo Guará,Chrysocyon brachyurus,Cerrado,23.0,Quase Ameaçado
+16,Tamanduá Bandeira,Myrmecophaga tridactyla,Cerrado,32.0,Vulnerável
+17,Arara Azul,Anodorhynchus hyacinthinus,Cerrado,1.5,Vulnerável
+18,Capivara,Hydrochoerus hydrochaeris,Várzea,65.0,Pouco Preocupante
+19,Mico Leão Dourado,Leontopithecus rosalia,Floresta,0.6,Em Perigo
+20,Anta Brasileira,Tapirus terrestris,Floresta,225.0,Vulnerável
+21,Tubarão Branco,Carcharodon carcharias,Oceano,1100.0,Vulnerável
+22,Manta Raia,Mobula birostris,Oceano,1350.0,Vulnerável
+23,Condor dos Andes,Vultur gryphus,Montanha,12.0,Vulnerável
+24,Leopardo das Neves,Panthera uncia,Montanha,55.0,Vulnerável
+25,Okapi,Okapia johnstoni,Floresta,250.0,Em Perigo
+26,Ornitorrinco,Ornithorhynchus anatinus,Rio,2.0,Quase Ameaçado
+27,Axolote,Ambystoma mexicanum,Rio,0.3,Em Perigo Crítico
+28,Camelo Bactriano,Camelus bactrianus,Deserto,700.0,Em Perigo Crítico
+29,Feneco,Vulpes zerda,Deserto,1.5,Pouco Preocupante
+30,Morcego Vampiro,Desmodus rotundus,Caverna,0.04,Pouco Preocupante
+31,Dragão de Komodo,Varanus komodoensis,Ilha,70.0,Em Perigo
+32,Saiga,Saiga tatarica,Estepe,40.0,Em Perigo Crítico
